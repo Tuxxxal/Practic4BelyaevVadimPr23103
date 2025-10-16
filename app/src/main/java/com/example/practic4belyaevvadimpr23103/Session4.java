@@ -4,4 +4,5 @@ public class Session4 {
     var a;
     var b;
     var c;
+    var d;
 }
